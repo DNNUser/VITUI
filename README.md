@@ -1,3 +1,11 @@
+To run 
+1) run  npm Install
+open broswer with port  http://localhost:5173/
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
